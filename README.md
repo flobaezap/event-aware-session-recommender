@@ -57,7 +57,3 @@ Las semillas de SASRec y sus variantes son 42, 43 y 44. La sensibilidad de pesos
 | Extensión dinámica | 25 |
 
 Los CSV de las corridas originales se generan en `ecommerce_data/eval/`; entre ellos `resultados_finales.csv`, `ablacion_test_por_semilla.csv`, `grilla_pesos_validacion.csv`, `significancia_ablacion.csv`, `resultados_por_largo_final.csv`, `darl_validacion.csv`, `darl_test_por_semilla.csv` y `darl_significancia.csv`. Las figuras originales se generan en `imgs/`. El punto 22.1.1 guarda la nueva figura en PDF y PNG, las métricas por evento, el control de checkpoints y los ranks. El punto 22.1.2 guarda los dos CSV del ejemplo. Los nuevos archivos se guardan en `recsys_feedback_paper` en Drive. El ejemplo es seleccionado deliberadamente como un caso favorable de test y no representa una estimación agregada del desempeño.
-
-## Compilar el paper
-
-Subir `main.tex`, `referencias.bib` y la carpeta `imgs` a Overleaf, elegir `main.tex` como archivo principal y pdfLaTeX como compilador. En local, si se dispone de TeX Live con `acmart` y `ACM-Reference-Format.bst`, ejecutar `pdflatex main`, `bibtex main`, `pdflatex main` y `pdflatex main` desde `paper/`. El paper no requiere descargar el dataset para compilar.
